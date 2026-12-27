@@ -62,3 +62,4 @@ Capture a baseline text report on every drive the day you get the machine. Six m
 Crystaldiskinfo is a trademark of its respective owner, and Shizuku refers to the elevation method the app uses. Drive attribute behavior and alert thresholds can differ by manufacturer and model.
 
 <!-- m:04290b1a95 -->
+
